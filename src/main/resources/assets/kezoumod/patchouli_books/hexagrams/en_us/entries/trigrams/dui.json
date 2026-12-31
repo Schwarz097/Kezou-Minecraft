@@ -1,0 +1,16 @@
+{
+  "name": "兑 · 泽",
+  "category": "kezoumod:trigrams",
+  "icon": "kezoumod:textures/mob_effect/dui_body.png",
+  "sortnum": 1,
+  "pages": [
+    {
+      "type": "patchouli:text",
+      "text": "$(bold)体 · 生息$()$(br)持续恢复生命。$(br2)$(bold)用 · 水蚀$()$(br)攻击叠加破甲效果，并将目标缓缓牵向身前。"
+    },
+    {
+      "type": "patchouli:empty",
+      "draw_filler": false
+    }
+  ]
+}

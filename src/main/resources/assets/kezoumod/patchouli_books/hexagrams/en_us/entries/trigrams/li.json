@@ -1,0 +1,16 @@
+{
+  "name": "离 · 火",
+  "category": "kezoumod:trigrams",
+  "icon": "kezoumod:textures/mob_effect/li_body.png",
+  "sortnum": 2,
+  "pages": [
+    {
+      "type": "patchouli:text",
+      "text": "$(bold)体 · 余烬$()$(br)免受火焰伤害。$(br2)$(bold)用 · 火焚$()$(br)攻击引燃目标，对燃烧中的目标造成额外伤害。"
+    },
+    {
+      "type": "patchouli:empty",
+      "draw_filler": false
+    }
+  ]
+}

@@ -1,0 +1,16 @@
+{
+  "name": "卦盘",
+  "category": "kezoumod:objects",
+  "icon": "kezoumod:divination_compass",
+  "sortnum": 0,
+  "pages": [
+    {
+      "type": "patchouli:text",
+      "text": "主手持卦盘右键起卦，卦盘置于背包时亦可生效。$(br2)当卦盘置于副手时则为解卦模式，按「解卦」键为求卦者解卦。$(br2)主动技能按「施术」键释放，再按取消。$(br2)身上仅可持有一个卦盘或天卦盘。"
+    },
+    {
+      "type": "patchouli:crafting",
+      "recipe": "kezoumod:divination_compass"
+    }
+  ]
+}

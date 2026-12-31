@@ -1,0 +1,16 @@
+{
+  "name": "艮 · 山",
+  "category": "kezoumod:trigrams",
+  "icon": "kezoumod:textures/mob_effect/gen_body.png",
+  "sortnum": 6,
+  "pages": [
+    {
+      "type": "patchouli:text",
+      "text": "$(bold)体 · 不动$()$(br)获得抗性提升。$(br2)$(bold)用 · 山封$()$(br)攻击使目标倒地，无法移动或被击退，解除后短暂免疫山封。"
+    },
+    {
+      "type": "patchouli:empty",
+      "draw_filler": false
+    }
+  ]
+}

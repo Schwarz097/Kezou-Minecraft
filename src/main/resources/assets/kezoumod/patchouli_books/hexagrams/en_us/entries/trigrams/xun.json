@@ -1,0 +1,16 @@
+{
+  "name": "巽 · 风",
+  "category": "kezoumod:trigrams",
+  "icon": "kezoumod:textures/mob_effect/xun_body.png",
+  "sortnum": 4,
+  "pages": [
+    {
+      "type": "patchouli:text",
+      "text": "$(bold)体 · 风墙$()$(br)反弹外来的投射物。$(br2)$(bold)用 · 风切$()$(br)攻击附带多段风刃追伤，最后一击击退目标。"
+    },
+    {
+      "type": "patchouli:empty",
+      "draw_filler": false
+    }
+  ]
+}

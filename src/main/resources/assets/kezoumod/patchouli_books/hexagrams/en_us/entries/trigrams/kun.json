@@ -1,0 +1,16 @@
+{
+  "name": "坤 · 地",
+  "category": "kezoumod:trigrams",
+  "icon": "kezoumod:textures/mob_effect/kun_body.png",
+  "sortnum": 7,
+  "pages": [
+    {
+      "type": "patchouli:text",
+      "text": "$(bold)体 · 地行$()$(br)自由穿行于大地之中。$(br2)$(bold)用 · 地陷$()$(br)$(bold)*主动技能$()$(br)使周围大地失去支撑，令敌人陷入其中并窒息。"
+    },
+    {
+      "type": "patchouli:empty",
+      "draw_filler": false
+    }
+  ]
+}

@@ -1,0 +1,16 @@
+{
+  "name": "震 · 雷",
+  "category": "kezoumod:trigrams",
+  "icon": "kezoumod:textures/mob_effect/zhen_body.png",
+  "sortnum": 3,
+  "pages": [
+    {
+      "type": "patchouli:text",
+      "text": "$(bold)体 · 雷反$()$(br)受击时为攻击者附加雷劫。$(br2)$(bold)用 · 雷引$()$(br)攻击时为目标附加雷劫。$(br2)雷劫结束时降下落雷，层数越高，伤害越高。"
+    },
+    {
+      "type": "patchouli:empty",
+      "draw_filler": false
+    }
+  ]
+}

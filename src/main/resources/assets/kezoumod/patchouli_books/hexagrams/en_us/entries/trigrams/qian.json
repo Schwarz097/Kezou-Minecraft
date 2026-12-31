@@ -1,0 +1,16 @@
+{
+  "name": "乾 · 天",
+  "category": "kezoumod:trigrams",
+  "icon": "kezoumod:textures/mob_effect/qian_body.png",
+  "sortnum": 0,
+  "pages": [
+    {
+      "type": "patchouli:text",
+      "text": "$(bold)体 · 御空$()$(br)如创造模式般飞行，免受摔落伤害。$(br2)$(bold)用 · 天坠$()$(br)$(bold)*主动技能$()$(br)反转重力，使周围敌人与自身升空后砸落，自身免受摔落伤害。"
+    },
+    {
+      "type": "patchouli:empty",
+      "draw_filler": false
+    }
+  ]
+}

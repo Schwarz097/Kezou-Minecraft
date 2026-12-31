@@ -1,0 +1,16 @@
+{
+  "name": "天卦盘",
+  "category": "kezoumod:objects",
+  "icon": "kezoumod:heaven_compass",
+  "sortnum": 1,
+  "pages": [
+    {
+      "type": "patchouli:text",
+      "text": "主手持盘右键，自选上下卦与动爻，变卦无需冷却，卦效持续生效。$(br2)置于副手时亦可解卦。"
+    },
+    {
+      "type": "patchouli:crafting",
+      "recipe": "kezoumod:heaven_compass"
+    }
+  ]
+}

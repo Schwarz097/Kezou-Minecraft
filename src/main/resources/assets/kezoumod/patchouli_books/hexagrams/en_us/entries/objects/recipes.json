@@ -1,0 +1,17 @@
+{
+  "name": "合成",
+  "category": "kezoumod:objects",
+  "icon": "minecraft:crafting_table",
+  "sortnum": -1,
+  "pages": [
+    {
+      "type": "patchouli:crafting",
+      "recipe": "kezoumod:divination_compass",
+      "recipe2": "kezoumod:divination_paper"
+    },
+    {
+      "type": "patchouli:crafting",
+      "recipe": "kezoumod:heaven_compass"
+    }
+  ]
+}
